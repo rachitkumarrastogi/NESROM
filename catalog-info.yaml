@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: rachit-labs
+  title: Rachit Labs
+  description: Rachit Labs — grouped in Backstage for ops visibility
+  annotations:
+    github.com/project-slug: rachitkumarrastogi/NESROM
+    backstage.io/techdocs-ref: dir:.
+spec:
+  owner: group:rastogiventuresllc
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: nesrom
+  description: Pixel Vault 36 — original retro games for Mac (native .app, native/)
+  annotations:
+    github.com/project-slug: rachitkumarrastogi/NESROM
+    backstage.io/techdocs-ref: dir:.
+  tags:
+  - labs
+  - native
+  - games
+  links:
+  - url: https://github.com/rachitkumarrastogi/NESROM
+    title: GitHub
+spec:
+  type: other
+  lifecycle: experimental
+  owner: group:rastogiventuresllc
+  system: rachit-labs
