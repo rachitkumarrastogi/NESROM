@@ -1,0 +1,4 @@
+site_name: NESROM (Pixel Vault 36)
+docs_dir: docs
+plugins:
+- techdocs-core

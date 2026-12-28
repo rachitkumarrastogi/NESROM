@@ -14,6 +14,7 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: nesrom
+  title: NESROM (Pixel Vault 36)
   description: Pixel Vault 36 — original retro games for Mac (native .app, native/)
   annotations:
     github.com/project-slug: rachitkumarrastogi/NESROM
